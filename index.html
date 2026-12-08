@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
 <meta name="description" content="广州市园校科教设备有限公司作品集：幼儿园厨房、遮阳、安防、窗帘、消毒与洗手间等基础环境建设。"/>
 <title>园校科教 · 幼教基础环境建设</title>
-<link rel="stylesheet" href="styles.css?v=20261206f"/>
+<link rel="stylesheet" href="styles.css?v=20261208a"/>
 </head>
 <body>
 <a class="skip" href="#main">跳到正文</a>
@@ -14,7 +14,8 @@
   <div class="header-inner">
     <a class="brand" href="#top">园校科教</a>
     <nav class="site-nav" aria-label="页面导航">
-      <a href="#works">作品</a>
+      <a href="#top">首页</a>
+      <a href="#categories">分类</a>
       <a href="#proof">实力</a>
       <a href="#scenes">场景</a>
       <a href="#partners">合作</a>
@@ -23,20 +24,98 @@
 </header>
 
 <main id="main">
-  <section class="hero" aria-label="首页">
-    <div class="hero-media">
-      <img src="img/open-mural.jpg" alt="幼儿园开园门面与手绘墙完成效果" width="1920" height="1268" fetchpriority="high"/>
-      <div class="hero-veil" aria-hidden="true"></div>
+  <!-- HERO slideshow -->
+  <section class="hero" id="home" aria-label="首页轮播" data-hero>
+    <div class="hero-slides" aria-live="polite">
+      <figure class="hero-slide is-active" data-slide>
+        <img src="img/open-mural.jpg" alt="幼儿园开园门面与手绘墙完成效果" width="1920" height="1268" fetchpriority="high"/>
+        <figcaption>开园门面 · 手绘墙落地</figcaption>
+      </figure>
+      <figure class="hero-slide" data-slide>
+        <img src="img/shade-hero.jpg" alt="幼儿园户外场地遮阳棚安装效果" width="1200" height="1600" loading="lazy"/>
+        <figcaption>户外遮阳棚 · 活动场地</figcaption>
+      </figure>
+      <figure class="hero-slide" data-slide>
+        <img src="img/kitchen-done.jpg" alt="食堂大锅与不锈钢灶台组装完成" width="787" height="1400" loading="lazy"/>
+        <figcaption>厨房设备 · 炒灶大锅</figcaption>
+      </figure>
+      <figure class="hero-slide" data-slide>
+        <img src="img/stair-after.jpg" alt="楼梯与通道改造完成效果" width="1280" height="960" loading="lazy"/>
+        <figcaption>园所通道 · 改造落地</figcaption>
+      </figure>
     </div>
+    <div class="hero-veil" aria-hidden="true"></div>
     <div class="hero-copy">
       <p class="eyebrow">广州市园校科教设备有限公司</p>
-      <h1>把园所的基础环境，<br/>做成园长能放心托付的事。</h1>
+      <div class="slogan-rotator" data-slogan aria-live="polite">
+        <p class="slogan is-active">把园所的基础环境，做成园长能放心托付的事。</p>
+        <p class="slogan">从新园开张到老园升级，一条线做完。</p>
+        <p class="slogan">安全、耐用、能落地，比好看的效果图更重要。</p>
+      </div>
+    </div>
+    <div class="hero-controls">
+      <button type="button" class="hero-chev" data-hero-prev aria-label="上一张">‹</button>
+      <div class="hero-dots" data-hero-dots role="tablist" aria-label="轮播页"></div>
+      <button type="button" class="hero-chev" data-hero-next aria-label="下一张">›</button>
     </div>
   </section>
 
+  <!-- PURPOSE -->
+  <section class="purpose" id="purpose" aria-labelledby="purpose-title">
+    <div class="wrap purpose-inner">
+      <p class="idea-name">看得见的落地</p>
+      <h2 id="purpose-title" class="display purpose-vision">做好幼教基础环境建设，为幼教事业尽一份力量。</h2>
+      <p class="purpose-support">从新园开张到老园升级，一条线做完；安全、耐用、能落地，比好看的效果图更重要；也能帮园方把财政资金真正用出去。</p>
+    </div>
+  </section>
+
+  <!-- CATEGORIES -->
+  <section class="categories" id="categories" aria-labelledby="categories-title">
+    <div class="wrap">
+      <p class="section-kicker"><span class="num">01</span> 分类</p>
+      <h2 id="categories-title" class="display">八个日常场景。</h2>
+      <p class="lede">厨房、遮阳、安防、窗帘、消毒、洗手间——每一项都是园所日常真正要扛住的东西。</p>
+      <div class="cat-grid">
+        <a class="cat-card" href="#kitchen">
+          <img src="img/kitchen-crane.jpg" alt="" loading="lazy" width="644" height="1400"/>
+          <span class="cat-label">厨房</span>
+        </a>
+        <a class="cat-card" href="#shade">
+          <img src="img/shade-hero.jpg" alt="" loading="lazy" width="1200" height="1600"/>
+          <span class="cat-label">遮阳棚</span>
+        </a>
+        <a class="cat-card" href="#canopy">
+          <img src="img/canopy-grille.jpg" alt="" loading="lazy" width="1707" height="1201"/>
+          <span class="cat-label">雨棚与防盗</span>
+        </a>
+        <a class="cat-card" href="#curtains">
+          <img src="img/curtain-room.jpg" alt="" loading="lazy" width="1920" height="876"/>
+          <span class="cat-label">课室窗帘</span>
+        </a>
+        <a class="cat-card" href="#uv">
+          <img src="img/uv-fixture.jpg" alt="" loading="lazy" width="1279" height="1706"/>
+          <span class="cat-label">消毒灯</span>
+        </a>
+        <a class="cat-card" href="#security">
+          <img src="img/xinan-install.jpg" alt="" loading="lazy" width="1279" height="1706"/>
+          <span class="cat-label">安防监控</span>
+        </a>
+        <a class="cat-card" href="#water">
+          <img src="img/water-station.jpg" alt="" loading="lazy" width="1174" height="1920"/>
+          <span class="cat-label">饮水与消毒</span>
+        </a>
+        <a class="cat-card" href="#restroom">
+          <img src="img/toilet-after.jpg" alt="" loading="lazy" width="1706" height="1279"/>
+          <span class="cat-label">洗手间</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROOF -->
   <section class="proof" id="proof" aria-labelledby="proof-title">
     <div class="wrap">
-      <p class="section-kicker"><span class="num">01</span> 实力</p>
+      <p class="section-kicker"><span class="num">02</span> 实力</p>
       <h2 id="proof-title" class="sr-only">过去一年的数字</h2>
       <div class="proof-grid">
         <div class="kpi">
@@ -63,98 +142,113 @@
     </div>
   </section>
 
-  <section class="convictions" id="works" aria-labelledby="convictions-title">
-    <div class="wrap">
-      <p class="section-kicker"><span class="num">02</span> 作品观</p>
-      <h2 id="convictions-title" class="sr-only">我们怎么做</h2>
-      <ol class="conviction-list">
-        <li class="reveal">
-          <span class="c-num">01</span>
-          <p>从新园开张到老园升级，一条线做完。</p>
-        </li>
-        <li class="reveal">
-          <span class="c-num">02</span>
-          <p>安全、耐用、能落地，比好看的效果图更重要。</p>
-        </li>
-        <li class="reveal">
-          <span class="c-num">03</span>
-          <p>也能帮园方把财政资金真正用出去。</p>
-        </li>
-      </ol>
+  <!-- EXPERTISE -->
+  <section class="expertise" id="expertise" aria-labelledby="expertise-title">
+    <div class="wrap expertise-layout">
+      <div class="expertise-media" aria-hidden="true">
+        <img src="img/open-mural.jpg" alt="" loading="lazy" width="1920" height="1268"/>
+      </div>
+      <div class="expertise-copy">
+        <p class="section-kicker"><span class="num">03</span> 专长</p>
+        <h2 id="expertise-title" class="sr-only">三条专长</h2>
+        <ul class="expertise-list" data-expertise>
+          <li class="expertise-item is-active" data-exp>
+            <h3>新园开张运营</h3>
+            <p>从新园开张到设备落地，一条线做完，让园长开园时少操心。</p>
+          </li>
+          <li class="expertise-item" data-exp>
+            <h3>老园升级改造</h3>
+            <p>安全、耐用、能落地，比好看的效果图更重要——改完就能用。</p>
+          </li>
+          <li class="expertise-item" data-exp>
+            <h3>财政资金落地</h3>
+            <p>也能帮园方把财政资金真正用出去，把预算变成看得见的环境。</p>
+          </li>
+        </ul>
+      </div>
     </div>
   </section>
 
+  <!-- SCENES -->
   <section class="scenes" id="scenes" aria-labelledby="scenes-title">
     <div class="wrap scenes-intro">
-      <p class="section-kicker"><span class="num">03</span> 场景</p>
+      <p class="section-kicker"><span class="num">04</span> 场景</p>
       <h2 id="scenes-title" class="display">看得见的落地。</h2>
-      <p class="lede">厨房、遮阳、安防、窗帘、消毒、洗手间——每一项都是园所日常真正要扛住的东西。</p>
+      <p class="lede">左右滑动查看每组实拍；点击可放大。</p>
     </div>
 
-    <!-- 厨房 -->
     <article class="chapter reveal" id="kitchen">
       <div class="wrap chapter-head">
         <p class="chapter-index">场景 01</p>
         <h3>厨房：吊得上去，装得稳，用得住。</h3>
         <p class="chapter-body">抽油烟机行车吊装、食堂大锅组装、上下门窗与<span class="nowrap">传菜口</span>——把厨房设备真正<span class="nowrap">落到园里</span>。</p>
       </div>
-      <div class="photo-row" role="list">
-        <figure class="photo tall" role="listitem">
-          <img src="img/kitchen-crane.jpg" alt="用行车吊装幼儿园厨房抽油烟机" loading="lazy" width="644" height="1400"/>
-          <figcaption>行车吊装</figcaption>
-        </figure>
-        <figure class="photo tall" role="listitem">
-          <img src="img/kitchen-done.jpg" alt="食堂大锅与不锈钢灶台组装完成" loading="lazy" width="787" height="1400"/>
-          <figcaption>炒灶大锅</figcaption>
-        </figure>
-        <figure class="photo square" role="listitem">
-          <img src="img/kitchen-pass.jpg" alt="厨房上下门窗与传菜口不锈钢改造完成" loading="lazy" width="1299" height="1279"/>
-          <figcaption>上下门窗 / 传菜口</figcaption>
-        </figure>
+      <div class="hstrip" data-hstrip>
+        <button type="button" class="hstrip-btn prev" data-hstrip-prev aria-label="上一张">‹</button>
+        <div class="hstrip-track" data-hstrip-track tabindex="0" role="list">
+          <figure class="hstrip-item" role="listitem" data-lightbox>
+            <img src="img/kitchen-crane.jpg" alt="用行车吊装幼儿园厨房抽油烟机" loading="lazy" width="644" height="1400"/>
+            <figcaption>行车吊装</figcaption>
+          </figure>
+          <figure class="hstrip-item" role="listitem" data-lightbox>
+            <img src="img/kitchen-done.jpg" alt="食堂大锅与不锈钢灶台组装完成" loading="lazy" width="787" height="1400"/>
+            <figcaption>炒灶大锅</figcaption>
+          </figure>
+          <figure class="hstrip-item" role="listitem" data-lightbox>
+            <img src="img/kitchen-pass.jpg" alt="厨房上下门窗与传菜口不锈钢改造完成" loading="lazy" width="1299" height="1279"/>
+            <figcaption>上下门窗 / 传菜口</figcaption>
+          </figure>
+        </div>
+        <button type="button" class="hstrip-btn next" data-hstrip-next aria-label="下一张">›</button>
       </div>
     </article>
 
-    <!-- 遮阳棚 -->
     <article class="chapter reveal" id="shade">
       <div class="wrap chapter-head">
         <p class="chapter-index">场景 02</p>
         <h3>遮阳棚：院子里的凉，也要收放自如。</h3>
         <p class="chapter-body">电动遮阳棚覆盖活动场地，热天把阳光挡住；需要时，也能收起来。</p>
       </div>
-      <div class="photo-row" role="list">
-        <figure class="photo wide video-card" role="listitem">
-          <video id="shadeVideo" muted playsinline preload="metadata" poster="img/shade-video-cover.jpg" aria-label="电动遮阳棚收起演示视频">
-            <source src="img/shade-retract.mp4" type="video/mp4"/>
-          </video>
-          <figcaption>电动遮阳棚演示</figcaption>
-        </figure>
-        <figure class="photo tall" role="listitem">
-          <img src="img/shade-hero.jpg" alt="幼儿园户外场地遮阳棚安装效果" loading="lazy" width="1200" height="1600"/>
-          <figcaption>户外遮阳</figcaption>
-        </figure>
-        <figure class="photo landscape" role="listitem">
-          <img src="img/shade-ground.jpg" alt="遮阳棚下的活动场地" loading="lazy" width="800" height="600"/>
-          <figcaption>场地遮荫</figcaption>
-        </figure>
+      <div class="hstrip" data-hstrip>
+        <button type="button" class="hstrip-btn prev" data-hstrip-prev aria-label="上一张">‹</button>
+        <div class="hstrip-track" data-hstrip-track tabindex="0" role="list">
+          <figure class="hstrip-item wide video-card" role="listitem">
+            <video id="shadeVideo" muted playsinline preload="metadata" poster="img/shade-video-cover.jpg" aria-label="电动遮阳棚收起演示视频">
+              <source src="img/shade-retract.mp4" type="video/mp4"/>
+            </video>
+            <figcaption>电动遮阳棚演示</figcaption>
+          </figure>
+          <figure class="hstrip-item" role="listitem" data-lightbox>
+            <img src="img/shade-hero.jpg" alt="幼儿园户外场地遮阳棚安装效果" loading="lazy" width="1200" height="1600"/>
+            <figcaption>户外遮阳</figcaption>
+          </figure>
+          <figure class="hstrip-item landscape" role="listitem" data-lightbox>
+            <img src="img/shade-ground.jpg" alt="遮阳棚下的活动场地" loading="lazy" width="800" height="600"/>
+            <figcaption>场地遮荫</figcaption>
+          </figure>
+        </div>
+        <button type="button" class="hstrip-btn next" data-hstrip-next aria-label="下一张">›</button>
       </div>
     </article>
 
-    <!-- 雨棚与防盗网 -->
     <article class="chapter reveal" id="canopy">
       <div class="wrap chapter-head">
         <p class="chapter-index">场景 03</p>
         <h3>雨棚与防盗网：门口先稳。</h3>
         <p class="chapter-body">与院子遮阳棚不同——这是出入口的挡雨与防护，看起来简单，却天天要用。</p>
       </div>
-      <div class="photo-row single" role="list">
-        <figure class="photo heroish" role="listitem">
-          <img src="img/canopy-grille.jpg" alt="幼儿园门口雨棚与防盗网安装完成" loading="lazy" width="1707" height="1201"/>
-          <figcaption>雨棚 · 防盗网</figcaption>
-        </figure>
+      <div class="hstrip" data-hstrip>
+        <button type="button" class="hstrip-btn prev" data-hstrip-prev aria-label="上一张">‹</button>
+        <div class="hstrip-track" data-hstrip-track tabindex="0" role="list">
+          <figure class="hstrip-item wide" role="listitem" data-lightbox>
+            <img src="img/canopy-grille.jpg" alt="幼儿园门口雨棚与防盗网安装完成" loading="lazy" width="1707" height="1201"/>
+            <figcaption>雨棚 · 防盗网</figcaption>
+          </figure>
+        </div>
+        <button type="button" class="hstrip-btn next" data-hstrip-next aria-label="下一张">›</button>
       </div>
     </article>
 
-    <!-- 窗帘 before/after -->
     <article class="chapter reveal" id="curtains">
       <div class="wrap chapter-head">
         <p class="chapter-index">场景 04</p>
@@ -182,110 +276,126 @@
         </div>
         <p class="credit-inline">窗帘配套：王建华夫妻档 · 阻燃</p>
       </div>
-      <div class="photo-row" role="list">
-        <figure class="photo landscape" role="listitem">
-          <img src="img/curtain-room.jpg" alt="午睡室阻燃窗帘安装完成" loading="lazy" width="1920" height="876"/>
-          <figcaption>阻燃窗帘</figcaption>
-        </figure>
-        <figure class="photo tall" role="listitem">
-          <img src="img/curtain-zebra.jpg" alt="日夜帘安装细节" loading="lazy" width="515" height="1200"/>
-          <figcaption>日夜帘细节</figcaption>
-        </figure>
+      <div class="hstrip" data-hstrip>
+        <button type="button" class="hstrip-btn prev" data-hstrip-prev aria-label="上一张">‹</button>
+        <div class="hstrip-track" data-hstrip-track tabindex="0" role="list">
+          <figure class="hstrip-item landscape" role="listitem" data-lightbox>
+            <img src="img/curtain-room.jpg" alt="午睡室阻燃窗帘安装完成" loading="lazy" width="1920" height="876"/>
+            <figcaption>阻燃窗帘</figcaption>
+          </figure>
+          <figure class="hstrip-item" role="listitem" data-lightbox>
+            <img src="img/curtain-zebra.jpg" alt="日夜帘安装细节" loading="lazy" width="515" height="1200"/>
+            <figcaption>日夜帘细节</figcaption>
+          </figure>
+        </div>
+        <button type="button" class="hstrip-btn next" data-hstrip-next aria-label="下一张">›</button>
       </div>
     </article>
 
-    <!-- 消毒灯 -->
     <article class="chapter reveal" id="uv">
       <div class="wrap chapter-head">
         <p class="chapter-index">场景 05</p>
         <h3>课室裸管消毒灯：高度对了，才算合格。</h3>
         <p class="chapter-body">不合格就改。课室裸管消毒灯更换，按规范高度落地。</p>
       </div>
-      <div class="photo-row" role="list">
-        <figure class="photo tall" role="listitem">
-          <img src="img/uv-fixture.jpg" alt="课室新装裸管消毒灯近景" loading="lazy" width="1279" height="1706"/>
-          <figcaption>灯具近景</figcaption>
-        </figure>
-        <figure class="photo landscape" role="listitem">
-          <img src="img/uv-room-blue.jpg" alt="整间课室消毒灯更换完成" loading="lazy" width="1706" height="1279"/>
-          <figcaption>整间课室</figcaption>
-        </figure>
-        <figure class="photo tall" role="listitem">
-          <img src="img/uv-room.jpg" alt="活动室消毒灯安装现场" loading="lazy" width="644" height="1146"/>
-          <figcaption>安装落地</figcaption>
-        </figure>
+      <div class="hstrip" data-hstrip>
+        <button type="button" class="hstrip-btn prev" data-hstrip-prev aria-label="上一张">‹</button>
+        <div class="hstrip-track" data-hstrip-track tabindex="0" role="list">
+          <figure class="hstrip-item" role="listitem" data-lightbox>
+            <img src="img/uv-fixture.jpg" alt="课室新装裸管消毒灯近景" loading="lazy" width="1279" height="1706"/>
+            <figcaption>灯具近景</figcaption>
+          </figure>
+          <figure class="hstrip-item landscape" role="listitem" data-lightbox>
+            <img src="img/uv-room-blue.jpg" alt="整间课室消毒灯更换完成" loading="lazy" width="1706" height="1279"/>
+            <figcaption>整间课室</figcaption>
+          </figure>
+          <figure class="hstrip-item" role="listitem" data-lightbox>
+            <img src="img/uv-room.jpg" alt="活动室消毒灯安装现场" loading="lazy" width="644" height="1146"/>
+            <figcaption>安装落地</figcaption>
+          </figure>
+        </div>
+        <button type="button" class="hstrip-btn next" data-hstrip-next aria-label="下一张">›</button>
       </div>
     </article>
 
-    <!-- 安防 -->
     <article class="chapter reveal" id="security">
       <div class="wrap chapter-head">
         <p class="chapter-index">场景 06</p>
         <h3>高空抛物与安防：该盯住的，要盯得住。</h3>
         <p class="chapter-body">室外高空抛物摄像头安装、NVR 通道落地，室内监控一并纳入园所安防。</p>
       </div>
-      <div class="photo-row" role="list">
-        <figure class="photo tall" role="listitem">
-          <img src="img/xinan-install.jpg" alt="工人在梯子上安装户外高空抛物摄像头" loading="lazy" width="1279" height="1706"/>
-          <figcaption>室外安装</figcaption>
-        </figure>
-        <figure class="photo landscape" role="listitem">
-          <img src="img/cam-nvr-lite.jpg" alt="NVR 4.0 Lite 界面，通道标注新高空抛物" loading="lazy" width="1706" height="1279"/>
-          <figcaption>NVR · 新高空抛物</figcaption>
-        </figure>
-        <figure class="photo landscape crop-nvr" role="listitem">
-          <img src="img/xinan-nvr.jpg" alt="校园录像主机与监控墙" loading="lazy" width="1706" height="1152"/>
-          <figcaption>校园录像主机</figcaption>
-        </figure>
-        <figure class="photo landscape" role="listitem">
-          <img src="img/cam-indoor.jpg" alt="室内监控墙与设备箱" loading="lazy" width="1706" height="1279"/>
-          <figcaption>室内监控</figcaption>
-        </figure>
+      <div class="hstrip" data-hstrip>
+        <button type="button" class="hstrip-btn prev" data-hstrip-prev aria-label="上一张">‹</button>
+        <div class="hstrip-track" data-hstrip-track tabindex="0" role="list">
+          <figure class="hstrip-item" role="listitem" data-lightbox>
+            <img src="img/xinan-install.jpg" alt="工人在梯子上安装户外高空抛物摄像头" loading="lazy" width="1279" height="1706"/>
+            <figcaption>室外安装</figcaption>
+          </figure>
+          <figure class="hstrip-item landscape" role="listitem" data-lightbox>
+            <img src="img/cam-nvr-lite.jpg" alt="NVR 4.0 Lite 界面，通道标注新高空抛物" loading="lazy" width="1706" height="1279"/>
+            <figcaption>NVR · 新高空抛物</figcaption>
+          </figure>
+          <figure class="hstrip-item landscape crop-nvr" role="listitem" data-lightbox>
+            <img src="img/xinan-nvr.jpg" alt="校园录像主机与监控墙" loading="lazy" width="1706" height="1152"/>
+            <figcaption>校园录像主机</figcaption>
+          </figure>
+          <figure class="hstrip-item landscape" role="listitem" data-lightbox>
+            <img src="img/cam-indoor.jpg" alt="室内监控墙与设备箱" loading="lazy" width="1706" height="1279"/>
+            <figcaption>室内监控</figcaption>
+          </figure>
+        </div>
+        <button type="button" class="hstrip-btn next" data-hstrip-next aria-label="下一张">›</button>
       </div>
     </article>
 
-    <!-- 饮水机 -->
     <article class="chapter reveal" id="water">
       <div class="wrap chapter-head">
         <p class="chapter-index">场景 07</p>
         <h3>饮水机与消毒柜：喝水、消毒，一起安排。</h3>
         <p class="chapter-body">课室幼儿饮水机与壁挂消毒柜，按孩子们的身高和使用习惯落地。</p>
       </div>
-      <div class="photo-row single" role="list">
-        <figure class="photo tall heroish" role="listitem">
-          <img src="img/water-station.jpg" alt="幼儿饮水机与上方消毒柜" loading="lazy" width="1174" height="1920"/>
-          <figcaption>饮水机 · 消毒柜</figcaption>
-        </figure>
+      <div class="hstrip" data-hstrip>
+        <button type="button" class="hstrip-btn prev" data-hstrip-prev aria-label="上一张">‹</button>
+        <div class="hstrip-track" data-hstrip-track tabindex="0" role="list">
+          <figure class="hstrip-item" role="listitem" data-lightbox>
+            <img src="img/water-station.jpg" alt="幼儿饮水机与上方消毒柜" loading="lazy" width="1174" height="1920"/>
+            <figcaption>饮水机 · 消毒柜</figcaption>
+          </figure>
+        </div>
+        <button type="button" class="hstrip-btn next" data-hstrip-next aria-label="下一张">›</button>
       </div>
     </article>
 
-    <!-- 洗手间 -->
     <article class="chapter reveal" id="restroom">
       <div class="wrap chapter-head">
         <p class="chapter-index">场景 08</p>
         <h3>洗手间改造：干净，够用，也适合小朋友。</h3>
         <p class="chapter-body">从老旧到翻新，蹲位、扶手、隔断与动线按幼儿尺度重做。</p>
       </div>
-      <div class="photo-row" role="list">
-        <figure class="photo landscape" role="listitem">
-          <img src="img/toilet-before.jpg" alt="洗手间改造前" loading="lazy" width="610" height="457"/>
-          <figcaption>改造前</figcaption>
-        </figure>
-        <figure class="photo landscape" role="listitem">
-          <img src="img/toilet-after.jpg" alt="洗手间改造后全景" loading="lazy" width="1706" height="1279"/>
-          <figcaption>改造后</figcaption>
-        </figure>
-        <figure class="photo landscape" role="listitem">
-          <img src="img/toilet-renovated.jpg" alt="洗手间改造完成：蹲位扶手与坐便" loading="lazy" width="1280" height="960"/>
-          <figcaption>改造完成</figcaption>
-        </figure>
+      <div class="hstrip" data-hstrip>
+        <button type="button" class="hstrip-btn prev" data-hstrip-prev aria-label="上一张">‹</button>
+        <div class="hstrip-track" data-hstrip-track tabindex="0" role="list">
+          <figure class="hstrip-item landscape" role="listitem" data-lightbox>
+            <img src="img/toilet-before.jpg" alt="洗手间改造前" loading="lazy" width="610" height="457"/>
+            <figcaption>改造前</figcaption>
+          </figure>
+          <figure class="hstrip-item landscape" role="listitem" data-lightbox>
+            <img src="img/toilet-after.jpg" alt="洗手间改造后全景" loading="lazy" width="1706" height="1279"/>
+            <figcaption>改造后</figcaption>
+          </figure>
+          <figure class="hstrip-item landscape" role="listitem" data-lightbox>
+            <img src="img/toilet-renovated.jpg" alt="洗手间改造完成：蹲位扶手与坐便" loading="lazy" width="1280" height="960"/>
+            <figcaption>改造完成</figcaption>
+          </figure>
+        </div>
+        <button type="button" class="hstrip-btn next" data-hstrip-next aria-label="下一张">›</button>
       </div>
     </article>
   </section>
 
   <section class="partners" id="partners" aria-labelledby="partners-title">
     <div class="wrap">
-      <p class="section-kicker"><span class="num">04</span> 合作</p>
+      <p class="section-kicker"><span class="num">05</span> 合作</p>
       <h2 id="partners-title" class="display">合作园所。</h2>
       <ul class="partner-list">
         <li>广州市黄埔区文新幼儿园</li>
@@ -303,7 +413,7 @@
 
   <section class="close" id="close" aria-labelledby="close-title">
     <div class="wrap">
-      <p class="section-kicker"><span class="num">05</span> 关于</p>
+      <p class="section-kicker"><span class="num">06</span> 关于</p>
       <h2 id="close-title" class="display">曾启智</h2>
       <p class="role">负责人</p>
       <p class="co">广州市园校科教设备有限公司</p>
@@ -322,6 +432,16 @@
   </div>
 </footer>
 
-<script src="app.js?v=20261206f" defer></script>
+<div class="lightbox" data-lightbox-root hidden>
+  <button type="button" class="lb-close" data-lb-close aria-label="关闭">×</button>
+  <button type="button" class="lb-nav prev" data-lb-prev aria-label="上一张">‹</button>
+  <figure class="lb-frame">
+    <img data-lb-img alt=""/>
+    <figcaption data-lb-cap></figcaption>
+  </figure>
+  <button type="button" class="lb-nav next" data-lb-next aria-label="下一张">›</button>
+</div>
+
+<script src="app.js?v=20261208a" defer></script>
 </body>
 </html>
